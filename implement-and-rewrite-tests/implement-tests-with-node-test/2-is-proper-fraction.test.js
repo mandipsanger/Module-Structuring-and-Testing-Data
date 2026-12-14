@@ -10,18 +10,39 @@ test("Basic proper fraction", () => {
 
 test("Numerator is greater than denominator", () => {
   assert.equal(isProperFraction(5, 3), false);
+  assert.equal(isProperFraction(-5, 3), false);
+  assert.equal(isProperFraction(5, -3), false);
+  assert.equal(isProperFraction(-5, -3), false);
 });
 
 test("Numerator and denominator are equal", () => {
   assert.equal(isProperFraction(4, 4), false);
+  assert.equal(isProperFraction(-4, 4), false);
+  assert.equal(isProperFraction(4, -4), false);
+  assert.equal(isProperFraction(-4, -4), false);
+});
+
+test("Numerator is smaller than denominator", () => {
+  assert.equal(isProperFraction(2, 5), true);
+  assert.equal(isProperFraction(-2, 5), true);
+  assert.equal(isProperFraction(2, -5), false);
+  assert.equal(isProperFraction(-2, -5), true);
 });
 
 test("Zero numerator and positive denominator", () => {
   assert.equal(isProperFraction(0, 5), true);
 });
 
+test("Zero numerator and negative denominator", () => {
+  assert.equal(isProperFraction(0, -5), false);
+});
+
 test("Positive numerator and zero denominator", () => {
   assert.equal(isProperFraction(5, 0), false);
+});
+
+test("Negative numerator and zero denominator", () => {
+  assert.equal(isProperFraction(-5, 0), false);
 });
 
 test("Both numerator and denominator are zero", () => {
