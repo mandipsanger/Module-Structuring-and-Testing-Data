@@ -39,4 +39,5 @@ test(`should return "Invalid angle" for angles outside the valid range`, () => {
   assert.equal(getAngleType(0), "Invalid angle");
   assert.equal(getAngleType(-10), "Invalid angle");
   assert.equal(getAngleType(360), "Invalid angle");
-  assert.equal(getAngleType(500), "Invalid angle");});
+  assert.equal(getAngleType(500), "Invalid angle");
+});
