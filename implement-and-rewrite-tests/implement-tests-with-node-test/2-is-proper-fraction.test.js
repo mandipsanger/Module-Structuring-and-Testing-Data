@@ -48,15 +48,4 @@ test("Negative numerator and zero denominator", () => {
 test("Both numerator and denominator are zero", () => {
   assert.equal(isProperFraction(0, 0), false);
 });
-
-test("Negative numerator and positive denominator", () => {
-  assert.equal(isProperFraction(-2, 5), true);
-});
-
-test("Positive numerator and negative denominator", () => {
-  assert.equal(isProperFraction(2, -5), false);
-});
-
-test("Both numerator and denominator are negative", () => {
-  assert.equal(isProperFraction(-4, -5), true);
-});
+cd

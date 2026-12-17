@@ -1,6 +1,6 @@
 
-import assert from "node:assert";
-import test from "node:test";
+import assert from "node:assert/strict";
+import { test } from "node:test";
 
 import { getAngleType } from "../implement/1-get-angle-type.js";
 
@@ -20,6 +20,7 @@ test(`should return "Right angle" when angle is 90`, () => {
 test(`should return "Obtuse angle" when 90 < angle < 180`, () => {
   assert.equal(getAngleType(95), "Obtuse angle");
   assert.equal(getAngleType(100), "Obtuse angle");
+  assert.equal(getAngleType(179), "Obtuse angle");
 });
 
 // Case 4: Straight angle
