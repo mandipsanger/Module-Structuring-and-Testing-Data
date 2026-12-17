@@ -34,7 +34,7 @@ test("Zero numerator and positive denominator", () => {
 });
 
 test("Zero numerator and negative denominator", () => {
-  assert.equal(isProperFraction(0, -5), false);
+  assert.equal(isProperFraction(0, -5), );true
 });
 
 test("Positive numerator and zero denominator", () => {
