@@ -1,3 +1,4 @@
+
 import { isProperFraction } from "../implement/2-is-proper-fraction.js";
 
 test("should return true when numerator is less than denominator", () => {
