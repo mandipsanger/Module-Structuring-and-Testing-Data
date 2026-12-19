@@ -18,5 +18,5 @@ export function isProperFraction(numerator, denominator) {
     return false;
   }
 
-  return Math.abs(numerator) <  denominator;
+  return Math.abs(numerator) < Math.abs(denominator);
 }

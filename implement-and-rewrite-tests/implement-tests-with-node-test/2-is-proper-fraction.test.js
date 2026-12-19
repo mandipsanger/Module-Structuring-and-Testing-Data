@@ -25,8 +25,8 @@ test("Numerator and denominator are equal", () => {
 test("Numerator is smaller than denominator", () => {
   assert.equal(isProperFraction(2, 5), true);
   assert.equal(isProperFraction(-2, 5), true);
-  assert.equal(isProperFraction(2, -5), false);
-  assert.equal(isProperFraction(-2, -5), false);
+  assert.equal(isProperFraction(2, -5), true);
+  assert.equal(isProperFraction(-2, -5), true);
 });
 
 test("Zero numerator and positive denominator", () => {
@@ -34,7 +34,7 @@ test("Zero numerator and positive denominator", () => {
 });
 
 test("Zero numerator and negative denominator", () => {
-  assert.equal(isProperFraction(0, -5), false);
+  assert.equal(isProperFraction(0, -5), true);
 });
 
 test("Positive numerator and zero denominator", () => {
